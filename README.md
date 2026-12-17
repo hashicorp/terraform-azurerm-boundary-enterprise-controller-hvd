@@ -4,9 +4,9 @@ Terraform module aligned with HashiCorp Validated Designs (HVD) to deploy Bounda
 
 <!-- ## Boundary Architecture
 
-This diagram shows a Boundary deployment with one controller and two sets of Boundary Workers, one for ingress and another for egress. Please review [Boundary deployment customizations doc](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/0.3.0/docs/deployment-customizations.md) to understand different deployment settings for the Boundary deployment. diagram wip
+This diagram shows a Boundary deployment with one controller and two sets of Boundary Workers, one for ingress and another for egress. Please review [Boundary deployment customizations doc](docs/deployment-customizations.md) to understand different deployment settings for the Boundary deployment. diagram wip
 
-![Boundary on Azure](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/0.3.0/docs/images/boundary-diagram.png) -->
+![Boundary on Azure](./docs/images/boundary-diagram.png) -->
 
 ## Prerequisites
 
@@ -41,7 +41,7 @@ This diagram shows a Boundary deployment with one controller and two sets of Bou
 - __Boundary TLS private key__ - file in PEM format, base64-encoded into a string, and stored as a plaintext secret.
 - __Boundary custom CA bundle__ - file in PEM format, base64-encoded into a string, and stored as a plaintext secret.
 
-  >📝 Note: see the [Boundary cert rotation docs](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/0.3.0/docs/boundary-cert-rotation.md) for instructions on how to base64-encode the certificates with proper formatting.
+  >📝 Note: see the [Boundary cert rotation docs](docs/boundary-cert-rotation.md) for instructions on how to base64-encode the certificates with proper formatting.
 
 #### Keys
 
@@ -59,7 +59,7 @@ One of the following mechanisms for shell access to Boundary EC2 instances:
 
 1. Create/configure/validate the applicable [prerequisites](#prerequisites).
 
-1. Nested within the [examples](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/examples/) directory are subdirectories that contain ready-made Terraform configurations of example scenarios for how to call and deploy this module. To get started, choose an example scenario. If you are not sure which example scenario to start with, then we recommend starting with the [default](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/examples/default) example.
+1. Nested within the [examples](examples/) directory are subdirectories that contain ready-made Terraform configurations of example scenarios for how to call and deploy this module. To get started, choose an example scenario. If you are not sure which example scenario to start with, then we recommend starting with the [default](examples/default) example.
 
 1. Copy all of the Terraform files from your example scenario of choice into a new destination directory to create your root Terraform configuration that will manage your Boundary deployment. If you are not sure where to create this new directory, it is common for us to see users create an `environments/` directory at the root of this repo, and then a subdirectory for each Boundary instance deployment, like so:
 
@@ -124,12 +124,12 @@ One of the following mechanisms for shell access to Boundary EC2 instances:
 
 Below are links to docs pages related to deployment customizations and day 2 operations of your Boundary Controller instance.
 
-- [Deployment Customizations](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/docs/deployment-customizations.md)
-- [Upgrading Boundary version](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/docs/boundary-version-upgrades.md)
-- [Rotating Boundary TLS/SSL certificates](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/docs/boundary-cert-rotation.md)
-- [Updating/modifying Boundary configuration settings](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/docs/boundary-config-settings.md)
-- [Deploying in Azure GovCloud](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/docs/govcloud-deployment.md)
-- [Authenticate to Boundary Cluster with Boundary CLI](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd/blob/main/docs/boundary-cli-auth.md)
+- [Deployment Customizations](docs/deployment-customizations.md)
+- [Upgrading Boundary version](docs/boundary-version-upgrades.md)
+- [Rotating Boundary TLS/SSL certificates](docs/boundary-cert-rotation.md)
+- [Updating/modifying Boundary configuration settings](docs/boundary-config-settings.md)
+- [Deploying in Azure GovCloud](docs/govcloud-deployment.md)
+- [Authenticate to Boundary Cluster with Boundary CLI](docs/boundary-cli-auth.md)
 
 ## Module support
 
